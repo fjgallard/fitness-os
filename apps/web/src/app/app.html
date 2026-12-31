@@ -1,0 +1,9 @@
+<main class="shell">
+  <fos-surface-card tone="elevated">
+    <h1 class="shell__title">Fitness OS</h1>
+    <p class="shell__subtitle">Today: {{ localDateKey }}</p>
+    <p class="shell__status" role="status">{{ apiStatusLabel() }}</p>
+  </fos-surface-card>
+
+  <router-outlet />
+</main>

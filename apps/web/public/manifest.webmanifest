@@ -1,0 +1,9 @@
+{
+  "name": "Fitness OS",
+  "short_name": "Fitness OS",
+  "theme_color": "#5f7a61",
+  "background_color": "#f6f8f3",
+  "display": "standalone",
+  "scope": "/",
+  "start_url": "/"
+}

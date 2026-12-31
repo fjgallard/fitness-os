@@ -1,0 +1,18 @@
+:host {
+  display: block;
+  border-radius: var(--fos-radius-card);
+  padding: var(--fos-space-4);
+  background-color: var(--fos-surface-card);
+  color: var(--fos-text-primary);
+  border: 1px solid var(--fos-border-subtle);
+}
+
+:host([data-tone='elevated']) {
+  background-color: var(--fos-surface-elevated);
+  box-shadow: var(--fos-shadow-soft);
+}
+
+:host([data-tone='accent']) {
+  background-color: var(--fos-surface-accent);
+  border-color: var(--fos-border-accent);
+}

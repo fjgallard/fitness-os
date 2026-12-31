@@ -1,0 +1,6 @@
+{
+  "projects": {
+    "dev": "REPLACE_WITH_DEV_FIREBASE_PROJECT_ID",
+    "prod": "REPLACE_WITH_PROD_FIREBASE_PROJECT_ID"
+  }
+}
