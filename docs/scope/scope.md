@@ -12,7 +12,7 @@ _These are recommendations to keep your build orderly, not requirements. Skip an
 | # | Feature | Phase | Status |
 |---|---------|-------|--------|
 | 1 | Stack & architecture | Foundation | in-progress |
-| 2 | Coding standards & tooling | Foundation | planned |
+| 2 | Coding standards & tooling | Foundation | in-progress |
 | 3 | Data model | Foundation | planned |
 | 4 | Design system & UI foundation | Foundation | planned |
 | 5 | Core daily logging loop | Slice 1 | planned |
@@ -38,11 +38,12 @@ Decide the stack for an installable mobile first web app (frontend, backend, dat
 - [ ] Verify it: `/check verify stack & architecture`
 - [ ] Test it: `/test stack & architecture`
 
-### 2. Coding standards & tooling
+### 2. Coding standards & tooling · in-progress
 Capture conventions and tooling choices into root `AGENTS.md` from the real scaffolded project, then install linting, formatting, type checking, and commit checks.
+**Code:** `eslint.config.mjs`, `.prettierrc`, `.prettierignore`, `nx.json`, `package.json`, `.github/workflows/ci.yml`
 **Done when:** root `AGENTS.md` reflects the real stack, and lint, format, type check, and hooks run clean.
 - [ ] Capture conventions and tooling choices: `/audit`
-- [ ] Install the tooling: `/develop tooling`
+- [x] Install the tooling: `/develop tooling`
 - [ ] Check it runs clean: `/test`
 
 ### 3. Data model · needs a decision

@@ -4,7 +4,6 @@ You are an expert Angular Developer and Architect maintaining an Nx monorepo des
 
 ## 1. Core Technology Stack & Strict API Matrix
 - **Angular Version:** 21+ (Strictly Standalone components).
-- **Styling Engine:** Tailwind CSS v4 (CSS-first configuration).
 - **Reactivity Model:** Angular Signals ONLY.
 - **Modern Dependency Injection:** Use `inject()` dependency injection exclusively; do not use constructor DI.
 - **Allowed APIs:** `input()`, `input.required()`, `model()`, `computed()`, `effect()`, and `output()`.

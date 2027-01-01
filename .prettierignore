@@ -5,3 +5,10 @@
 /.nx/workspace-data
 .nx/self-healing
 .angular
+.agents
+.cursor
+.github/skills
+agents
+pnpm-lock.yaml
+skills-lock.json
+**/*.md

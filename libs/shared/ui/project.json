@@ -4,5 +4,13 @@
   "sourceRoot": "libs/shared/ui/src",
   "projectType": "library",
   "prefix": "fos",
-  "tags": ["domain:shared", "type:ui", "platform:web"]
+  "tags": ["domain:shared", "type:ui", "platform:web"],
+  "targets": {
+    "typecheck": {
+      "executor": "nx:run-commands",
+      "options": {
+        "command": "tsc --noEmit -p libs/shared/ui/tsconfig.json"
+      }
+    }
+  }
 }

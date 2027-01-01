@@ -20,10 +20,12 @@ async function bootstrap(): Promise<void> {
   const globalPrefix = 'api';
 
   app.setGlobalPrefix(globalPrefix);
-  app.use((_request: unknown, response: CacheableResponse, next: () => void) => {
-    response.setHeader('Cache-Control', 'private, no-store');
-    next();
-  });
+  app.use(
+    (_request: unknown, response: CacheableResponse, next: () => void) => {
+      response.setHeader('Cache-Control', 'private, no-store');
+      next();
+    },
+  );
 
   const port = Number(process.env['PORT'] ?? 3000);
   await app.listen(port, '0.0.0.0');

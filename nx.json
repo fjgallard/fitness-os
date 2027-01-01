@@ -19,6 +19,12 @@
       }
     },
     {
+      "plugin": "@nx/vitest",
+      "options": {
+        "testTargetName": "test"
+      }
+    },
+    {
       "plugin": "@nx/webpack/plugin",
       "options": {
         "buildTargetName": "build",
@@ -38,6 +44,10 @@
       "inputs": ["production", "^production"]
     },
     "@angular/build:unit-test": {
+      "cache": true,
+      "inputs": ["default", "^production"]
+    },
+    "typecheck": {
       "cache": true,
       "inputs": ["default", "^production"]
     }

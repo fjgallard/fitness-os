@@ -1,11 +1,21 @@
 import nx from '@nx/eslint-plugin';
+import eslintConfigPrettier from 'eslint-config-prettier';
 
 const eslintConfig = [
   ...nx.configs['flat/base'],
   ...nx.configs['flat/typescript'],
   ...nx.configs['flat/javascript'],
   {
-    ignores: ['**/dist', '**/out-tsc'],
+    ignores: [
+      '**/dist',
+      '**/out-tsc',
+      '**/.angular',
+      '**/.agents',
+      '**/.cursor',
+      '.github/skills',
+      '**/coverage',
+      '**/tmp',
+    ],
   },
   {
     files: ['**/*.ts', '**/*.tsx', '**/*.js', '**/*.jsx'],
@@ -49,7 +59,11 @@ const eslintConfig = [
             },
             {
               sourceTag: 'type:ui',
-              onlyDependOnLibsWithTags: ['type:ui', 'type:util', 'type:contract'],
+              onlyDependOnLibsWithTags: [
+                'type:ui',
+                'type:util',
+                'type:contract',
+              ],
             },
             {
               sourceTag: 'type:data',
@@ -69,18 +83,26 @@ const eslintConfig = [
     },
   },
   {
-    files: [
-      '**/*.ts',
-      '**/*.tsx',
-      '**/*.cts',
-      '**/*.mts',
-      '**/*.js',
-      '**/*.jsx',
-      '**/*.cjs',
-      '**/*.mjs',
-    ],
-    rules: {},
+    files: ['**/*.ts', '**/*.tsx', '**/*.cts', '**/*.mts'],
+    rules: {
+      '@typescript-eslint/no-explicit-any': 'error',
+      curly: ['error', 'all'],
+      'max-depth': ['error', 2],
+    },
   },
+  {
+    files: ['apps/**/src/**/*.ts', 'libs/**/src/**/*.ts'],
+    rules: {
+      'no-restricted-syntax': [
+        'error',
+        {
+          selector: 'ExportDefaultDeclaration',
+          message: 'Use named exports instead of default exports.',
+        },
+      ],
+    },
+  },
+  eslintConfigPrettier,
 ];
 
 export default eslintConfig;

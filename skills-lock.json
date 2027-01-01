@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "skills": {
+    "angular-developer": {
+      "source": "angular/skills",
+      "sourceType": "github",
+      "skillPath": "angular-developer/SKILL.md",
+      "computedHash": "2b7d619f4ed454132725aba2938dd5675258be242b6a9361d7039bad19b60c9c"
+    },
+    "angular-new-app": {
+      "source": "angular/skills",
+      "sourceType": "github",
+      "skillPath": "angular-new-app/SKILL.md",
+      "computedHash": "deede92b2a3bbe4158f8671fc05c7950c4fb193df43dc69fc2c331aac50c57b9"
+    },
+    "gemini-api-cli": {
+      "source": "google-gemini/gemini-skills",
+      "sourceType": "github",
+      "skillPath": "skills/gemini-api-cli/SKILL.md",
+      "computedHash": "bc1bec469f72c4e1fe7a982e2c2bb2c21279ce3a1169145c2f622bbe1b5ee057"
+    },
+    "gemini-api-dev": {
+      "source": "google-gemini/gemini-skills",
+      "sourceType": "github",
+      "skillPath": "skills/gemini-api-dev/SKILL.md",
+      "computedHash": "805e99f2f3c734b69d26361feed9b45a98dfff262e7164bd168df9d337319890"
+    },
+    "gemini-embeddings-rag": {
+      "source": "google-gemini/gemini-skills",
+      "sourceType": "github",
+      "skillPath": "skills/gemini-embeddings-rag/SKILL.md",
+      "computedHash": "bf96ac7c7ee6f3e45213c1a18fd72e5f898372e3c49dea994f840f607d917f61"
+    },
+    "gemini-live-api-dev": {
+      "source": "google-gemini/gemini-skills",
+      "sourceType": "github",
+      "skillPath": "skills/gemini-live-api-dev/SKILL.md",
+      "computedHash": "d6b5af08ad866d5a6a37793068aa412f59d752ba1b71b1f0b8a89253483dd3ac"
+    },
+    "gemini-omni-flash-api": {
+      "source": "google-gemini/gemini-skills",
+      "sourceType": "github",
+      "skillPath": "skills/gemini-omni-flash-api/SKILL.md",
+      "computedHash": "4bce50543d60d6d94c125ca091c6df94867b64a7128def1bcb5b4e24de59355d"
+    },
+    "genie-4-live-world": {
+      "source": "google-gemini/gemini-skills",
+      "sourceType": "github",
+      "skillPath": "skills/genie-4-live-world/SKILL.md",
+      "computedHash": "7f7c0dc0e4a33799cbf54edee657f19a570a0bd202db007bc21770b8b7a36d34"
+    }
+  }
+}
