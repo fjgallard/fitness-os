@@ -36,7 +36,7 @@ Decide the stack for an installable mobile first web app (frontend, backend, dat
 - [x] Decide the stack (spec): `/architect stack & architecture`
 - [x] Scaffold from the decision: `/develop stack & architecture`
 - [ ] Verify it: `/check verify stack & architecture`
-- [ ] Test it: `/test stack & architecture`
+- [x] Test it: `/test stack & architecture`
 
 ### 2. Coding standards & tooling · in-progress
 Capture conventions and tooling choices into root `AGENTS.md` from the real scaffolded project, then install linting, formatting, type checking, and commit checks.
